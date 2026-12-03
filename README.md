@@ -11,7 +11,7 @@
 </p>
 
 <p>
-  <a href="https://www.linkedin.com/in/SebasR12" target="_blank">
+  <a href="https://www.linkedin.com/in/sebastian-rodriguez-it/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:sebasrod1438@gmail.com">
