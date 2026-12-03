@@ -1,81 +1,58 @@
-<h1 align="center">Sebastián Rodríguez Valverde</h1>
-<p align="center">
-  <strong>Computer & Systems Engineer (B.Sc. in Ingeniería Informática) | Backend & Full-Stack Developer</strong><br>
-  📍 Costa Rica
+# Hi there, I'm Sebastián Rodríguez 👋
+
+**Systems & Computer Engineer | Backend & Full-Stack Developer**  
+🎓 B.Sc. in Computer Engineering — Universidad Castro Carazo (GPA: 92.47)  
+📍 Alajuela, Costa Rica  
+
+I'm a software engineer specialized in building scalable backend architectures, RESTful APIs, and relational database solutions using **.NET & C#**, complemented by frontend development in **Blazor** and server deployments on **Linux**.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/SebasR12)
+[![Gmail](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sebasrod1438@gmail.com)
+
+---
+
+### 🛠️ Languages & Tools
+
+#### Backend & Databases
+![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+![Lua](https://img.shields.io/badge/Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white)
+
+#### Frontend
+![Blazor](https://img.shields.io/badge/Blazor-512BD4?style=for-the-badge&logo=blazor&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
+
+#### DevOps, OS & Tools
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)
+
+---
+
+### 🚀 Featured Projects
+
+* **[SistemaInventario_API](https://github.com/SebasR12/SistemaInventario_API)** — RESTful API for enterprise inventory management built with `ASP.NET Core`, `Entity Framework Core`, and `SQL Server`, documented with Swagger.
+* **[Frontend_Inventario](https://github.com/SebasR12/Frontend_Inventario)** — Interactive SPA frontend built 100% with `Blazor WebAssembly` to consume the inventory API in real time.
+* **CoreSound** — Self-contained `ASP.NET Core Web API` in C# engineered to resolve track/playlist metadata and handle audio processing using native libraries without external `.exe` dependencies.
+* **TitaniumBosses** — Server-side `Java` plugin (Paper/Spigot API) implementing multi-phase state machines, dynamic entity scaling, and YAML persistence.
+
+---
+
+### 📊 GitHub Stats
+
+<p align="left">
+  <img src="https://github-readme-stats.vercel.app/api?username=SebasR12&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SebasR12&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top Languages" />
 </p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/SebasR12" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="mailto:sebasrod1438@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-</p>
-
----
-
-### 👨‍💻 Professional Summary
-
-Computer Engineering graduate (**Universidad Castro Carazo**, Weighted GPA: **92.47 / 100**) with a strong academic and practical foundation in **Software Engineering**, **Data Structures**, **Relational Databases**, and **Network Architecture**. Specialized in **Backend Development** using the **.NET ecosystem**, building modular RESTful APIs and self-contained services, complemented by frontend development in **Blazor WebAssembly** and server administration on **Linux**.
-
-* 🔭 **Core Focus:** Backend Architecture, RESTful APIs, Database Design, and Scalable Web Applications.
-* ⚙️ **Engineering Principles:** Clean Code, SOLID principles, modular design, and zero-dependency native implementations.
-* 🌐 **Languages:** Spanish (Native) | English (Technical & Conversational – B2).
-
----
-
-### 🛠️ Technical Stack
-
-| Area | Technologies & Tools |
-| :--- | :--- |
-| **Backend & Core Languages** | `C#` • `ASP.NET Core Web API` • `Entity Framework Core` • `Java` • `Kotlin` • `Lua` |
-| **Frontend** | `Blazor WebAssembly` • `Angular` • `TypeScript` • `JavaScript` • `HTML5` • `CSS3` • `Bootstrap` |
-| **Databases** | `SQL Server (SSMS)` • `Relational Database Modeling` • `T-SQL` • `LINQ` |
-| **Systems, Networks & Tools** | `Git` • `GitHub` • `Linux (Ubuntu Server / Fedora)` • `TCP/IP Networking` • `Postman` • `Swagger / OpenAPI` |
-
----
-
-### 🚀 Featured Engineering Projects
-
-#### 1. [SistemaInventario_API](https://github.com/SebasR12/SistemaInventario_API)
-> **Enterprise Inventory Management RESTful API**
-* Developed with **ASP.NET Core Web API**, **Entity Framework Core**, and **SQL Server**.
-* Implements clean data access layers, DTOs, validation rules, and complete CRUD workflows for inventory, products, and suppliers.
-* Documented with **Swagger / OpenAPI** for streamlined API testing and consumption.
-
-#### 2. [Frontend_Inventario](https://github.com/SebasR12/Frontend_Inventario)
-> **Single-Page Application (SPA) Client**
-* Built 100% with **Blazor WebAssembly** and **C#**.
-* Consumes `SistemaInventario_API` asynchronously to deliver real-time inventory tracking, dynamic tables, and responsive UI views.
-
-#### 3. CoreSound *(Self-Contained Audio & Metadata API)*
-> **Native C# Backend Service**
-* Engineered in **ASP.NET Core** relying purely on native libraries—eliminating external `.exe` dependencies.
-* Handles playlist/track metadata resolution and asynchronous audio stream processing under a modular architecture.
-
-#### 4. TitaniumBosses
-> **Event-Driven Game Server Plugin**
-* Built in **Java** (Paper/Spigot API) applying Object-Oriented Design Patterns.
-* Features multi-phase state logic, dynamic entity attribute scaling, and structured YAML persistence.
-
----
-
-### 🎓 Education & Academic Highlights
-
-**Bachelor's Degree in Computer Engineering (Bachillerato en Ingeniería Informática)**  
-*Universidad Castro Carazo — Costa Rica* | **Weighted GPA: 92.47 / 100**
-
-* **Capstone / Corporate Internship (Práctica Empresarial):** `98 / 100`
-* **Software Engineering & Systems Analysis:** Software Engineering (`95/100`), Systems Auditing (`95/100`), Project Formulation & Evaluation (`93/100`)
-* **Core Programming & Algorithms:** Data Structures (`99/100`), Programming I–V (`97–99/100`), Computer Architecture (`100/100`)
-* **Infrastructure & Networking:** Operating Systems (`97/100`), Computer Networks I & II (`92/100` & `99/100`)
-
----
-
-### 📊 GitHub Metrics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=SebasR12&show_icons=true&theme=tokyonight&hide_border=true" alt="Sebastián's GitHub Stats" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SebasR12&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="165"/>
-</p>
+```[cite: 1]
