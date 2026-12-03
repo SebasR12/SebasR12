@@ -29,11 +29,21 @@
 <!-- CAJA DE PERFIL PROFESIONAL -->
 > [!NOTE]
 > ### 👨‍💻 Executive Summary
-> **Computer & Systems Engineering** graduate from **Universidad Castro Carazo** (Weighted GPA: **92.47 / 100**), specializing in **Backend Development**, **RESTful API Architecture**, and **Relational Databases**. Focused on building modular, maintainable, and self-contained software solutions using the **.NET ecosystem**, complemented by responsive frontend interfaces in **Blazor** and server administration on **Linux**.
+> **Computer & Systems Engineering** graduate from **Universidad Castro Carazo** (Weighted GPA: **92.47 / 100**), specializing in **Backend Development**, **RESTful API Architecture**, and **Relational Databases**. Focused on building modular, maintainable, and self-contained software solutions using the **.NET ecosystem**, complemented by responsive frontend interfaces in **Blazor**.
 >
 > * **Core Focus:** Backend Architecture, API Design, Relational Data Modeling, and Full-Stack Web Systems.
 > * **Engineering Approach:** SOLID principles, Clean Architecture, modular design, and native zero-dependency implementations.
 > * **Languages:** Spanish (Native) • English (Technical & Conversational — B2).
+> * **Availability:** Open to **Junior / Entry-Level** roles in **Backend** or **Full-Stack** development (On-site, Hybrid, or Remote • Costa Rica & International).
+
+---
+
+### ⚙️ How I Work & Engineering Practices
+
+* **Clean API & Endpoint Design:** RESTful conventions, clear status codes, DTO mappings, input validation, and interactive documentation via Swagger / OpenAPI.
+* **Separation of Concerns:** Decoupled layers (controllers/endpoints, services, data access) following SOLID principles and modular architecture.
+* **Error Handling & Reliability:** Predictable validation/error responses, structured data flows, and self-contained components without external executable dependencies.
+* **Relational Data Integrity:** Normalized schemas, foreign keys, constraints, and maintainable queries with Entity Framework Core and LINQ.
 
 ---
 
@@ -68,14 +78,12 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4 align="center">🐧 Systems, OS & DevOps</h4>
+      <h4 align="center">🔧 Version Control & Tooling</h4>
       <p align="center">
-        <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
-        <img src="https://img.shields.io/badge/Ubuntu_Server-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" alt="Ubuntu Server" />
-        <img src="https://img.shields.io/badge/Fedora-51A2DA?style=for-the-badge&logo=fedora&logoColor=white" alt="Fedora" />
-        <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash" />
         <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
         <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+        <img src="https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white" alt="Visual Studio" />
+        <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code" />
       </p>
     </td>
     <td width="50%" valign="top">
