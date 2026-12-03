@@ -51,7 +51,6 @@
         <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
         <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
         <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" />
-        <img src="https://img.shields.io/badge/Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white" />
       </p>
     </td>
     <td width="50%" valign="top">
@@ -103,8 +102,8 @@
       <p><strong>Enterprise Inventory Management RESTful API</strong></p>
       <ul>
         <li>Built with <strong>ASP.NET Core Web API</strong>, <strong>Entity Framework Core</strong>, and <strong>SQL Server</strong>.</li>
-        <li>Implements structured data access, DTO mappings, input validation, and full CRUD workflows.</li>
-        <li>Interactive API documentation via <strong>Swagger / OpenAPI</strong>.</li>
+        <li>Implements structured data access layers, DTO mappings, input validation, and full CRUD workflows.</li>
+        <li>Interactive endpoint documentation and testing via <strong>Swagger / OpenAPI</strong>.</li>
       </ul>
       <p>
         <code>C#</code> <code>.NET</code> <code>EF Core</code> <code>SQL Server</code> <code>Swagger</code>
@@ -112,11 +111,11 @@
     </td>
     <td width="50%" valign="top">
       <h4>🖥️ <a href="https://github.com/SebasR12/Frontend_Inventario">Frontend_Inventario</a></h4>
-      <p><strong>Single-Page Application (SPA) Client</strong></p>
+      <p><strong>Single-Page Application (SPA) Web Client</strong></p>
       <ul>
         <li>Developed 100% with <strong>Blazor WebAssembly</strong> and <strong>C#</strong>.</li>
-        <li>Consumes <code>SistemaInventario_API</code> asynchronously for real-time inventory control.</li>
-        <li>Responsive interface with dynamic tables and component-based state management.</li>
+        <li>Consumes <code>SistemaInventario_API</code> asynchronously for real-time stock and inventory management.</li>
+        <li>Responsive interface with dynamic data tables and component-based state management.</li>
       </ul>
       <p>
         <code>Blazor WASM</code> <code>C#</code> <code>Bootstrap</code> <code>REST Client</code>
@@ -126,9 +125,9 @@
   <tr>
     <td width="50%" valign="top">
       <h4>🎵 CoreSound <em>(Self-Contained Backend)</em></h4>
-      <p><strong>Native Audio & Metadata Resolution API</strong></p>
+      <p><strong>Native Media & Metadata Resolution Web API</strong></p>
       <ul>
-        <li>Engineered in <strong>ASP.NET Core</strong> using pure native libraries without external <code>.exe</code> binaries.</li>
+        <li>Engineered in <strong>ASP.NET Core</strong> using pure native libraries without external <code>.exe</code> dependencies.</li>
         <li>Resolves track/playlist metadata and handles asynchronous stream processing.</li>
         <li>Modular service architecture built for cross-platform reliability.</li>
       </ul>
@@ -137,15 +136,15 @@
       </p>
     </td>
     <td width="50%" valign="top">
-      <h4>⚔️ TitaniumBosses</h4>
-      <p><strong>Event-Driven Game Server Plugin</strong></p>
+      <h4>🐧 Linux Server Infrastructure & Automation</h4>
+      <p><strong>Self-Hosted Environments & Shell Scripting</strong></p>
       <ul>
-        <li>Custom server-side plugin built in <strong>Java</strong> (Paper/Spigot API).</li>
-        <li>Implements multi-phase state machines and dynamic entity attribute scaling.</li>
-        <li>Structured YAML configuration and persistent loot drop systems.</li>
+        <li>Deployment, hardening, and administration of dedicated services on <strong>Ubuntu Server</strong>.</li>
+        <li>Process lifecycle management, environment configuration, and task automation via <strong>Bash</strong>.</li>
+        <li>Network diagnostics, firewall rules, and runtime optimization on Linux systems.</li>
       </ul>
       <p>
-        <code>Java</code> <code>OOP</code> <code>Paper API</code> <code>YAML</code> <code>Event-Driven</code>
+        <code>Ubuntu Server</code> <code>Linux</code> <code>Bash</code> <code>Networking</code> <code>SysAdmin</code>
       </p>
     </td>
   </tr>
