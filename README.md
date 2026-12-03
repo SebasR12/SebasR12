@@ -136,15 +136,15 @@
       </p>
     </td>
     <td width="50%" valign="top">
-      <h4>🐧 Linux Server Infrastructure & Automation</h4>
-      <p><strong>Self-Hosted Environments & Shell Scripting</strong></p>
+      <h4>🗄️ SQL Server Inventory & Stock Schema</h4>
+      <p><strong>Relational Database Design & Data Layer</strong></p>
       <ul>
-        <li>Deployment, hardening, and administration of dedicated services on <strong>Ubuntu Server</strong>.</li>
-        <li>Process lifecycle management, environment configuration, and task automation via <strong>Bash</strong>.</li>
-        <li>Network diagnostics, firewall rules, and runtime optimization on Linux systems.</li>
+        <li>Normalized relational schema in <strong>SQL Server (SSMS)</strong> supporting products, categories, stock movements, and referential integrity.</li>
+        <li>Mapped via <strong>Entity Framework Core</strong> and queried with <strong>LINQ</strong> to power <code>SistemaInventario_API</code>.</li>
+        <li>Structured foreign keys, constraints, and indexed lookups for consistent transactional data.</li>
       </ul>
       <p>
-        <code>Ubuntu Server</code> <code>Linux</code> <code>Bash</code> <code>Networking</code> <code>SysAdmin</code>
+        <code>SQL Server</code> <code>SSMS</code> <code>EF Core</code> <code>LINQ</code> <code>Relational DB</code>
       </p>
     </td>
   </tr>
@@ -201,25 +201,4 @@
 
 ---
 
-### 📊 GitHub Analytics & Activity
-
-<div align="center">
-  <table>
-    <tr>
-      <td align="center">
-        <img src="https://github-readme-stats.vercel.app/api?username=SebasR12&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" height="170" alt="GitHub Stats" />
-      </td>
-      <td align="center">
-        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SebasR12&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" height="170" alt="Top Languages" />
-      </td>
-    </tr>
-    <tr>
-      <td colspan="2" align="center">
-        <img src="https://github-readme-streak-stats.herokuapp.com/?user=SebasR12&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" />
-      </td>
-    </tr>
-  </table>
-</div>
-
 ![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:512BD4,50:161B22,100:0D1117&height=95&section=footer)
-```[cite: 1]
